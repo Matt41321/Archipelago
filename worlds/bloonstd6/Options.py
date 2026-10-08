@@ -19,7 +19,7 @@ class TotalMaps(Range):
     """
 
     range_start = 10
-    range_end = 85
+    range_end = 88
     default = 15
     display_name = "Total Map Count"
 

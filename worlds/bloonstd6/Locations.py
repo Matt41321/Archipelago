@@ -119,6 +119,7 @@ class BloonsLocations:
             "SunsetGulch",
             "MushroomGrotto",   
             "Ascent",
+            "ShipCapture"
         ],
         "expert": [
             "GlacialTrail",
@@ -225,6 +226,7 @@ class BloonsLocations:
         "Tricky Tracks": "TrickyTracks",
         "Skull Tweak": "SkullTweak",
         "Ascent": "Ascent",
+        "Ship Capture": "ShipCapture",
     }
 
     id_to_display_name: Dict[str, str] = {v: k for k, v in display_name_to_id.items()}
