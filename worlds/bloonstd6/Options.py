@@ -136,6 +136,7 @@ _ALL_MONKEY_DISPLAY_NAMES = frozenset([
     "Heli Pilot", "Mortar Monkey", "Dartling Gunner", "Wizard Monkey", "Super Monkey",
     "Ninja Monkey", "Alchemist", "Druid", "Mermonkey", "Banana Farm", "Spike Factory",
     "Monkey Village", "Engineer Monkey", "Beast Handler", "Desperado", "Skywarden",
+    "Bloonscrapper",
 ])
 
 
@@ -211,10 +212,10 @@ class KnowledgeMode(Choice):
     How Monkey Knowledge is handled.
 
     Unlock Checks: Each Monkey Knowledge node is its own item. Once received, click it in the
-                   Knowledge Tree to send a check. {Adds 134 checks}
+                   Knowledge Tree to send a check. {Adds 145 checks}
     Automatic:     Each Monkey Knowledge node is its own item but you don't have to activate them
                    in the tree's and have no checks for activating them.
-    Progressive:   The 134 knowledge items are replaced with 7 "Progressive Knowledge" items.
+    Progressive:   The 145 knowledge items are replaced with 7 "Progressive Knowledge" items.
                    Each one activates the next full layer of the Knowledge Tree across all
                    branches.
     """

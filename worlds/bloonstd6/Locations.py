@@ -94,6 +94,7 @@ class BloonsLocations:
             "SpiceIslands",
             "LostCrevasse",
             "AncientPortal",
+            "ScrapyardDerby"
         ],
         "advanced": [
             "CastleRevenge",
@@ -227,6 +228,7 @@ class BloonsLocations:
         "Skull Tweak": "SkullTweak",
         "Ascent": "Ascent",
         "Ship Capture": "ShipCapture",
+        "Scrapyard Derby": "ScrapyardDerby"
     }
 
     id_to_display_name: Dict[str, str] = {v: k for k, v in display_name_to_id.items()}

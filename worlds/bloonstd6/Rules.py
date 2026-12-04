@@ -50,6 +50,7 @@ DAMAGE_TOWERS: frozenset = frozenset({
     "EngineerMonkey-TUnlock",
     "BeastHandler-TUnlock",
     "Skywarden-TUnlock",
+    "Bloonscrapper-TUnlock",
 })
 
 # Towers that can detect/pop camo bloons.
@@ -71,7 +72,8 @@ CAMO_CAPABLE_TOWERS: frozenset = frozenset({
     "SpikeFactory-TUnlock",
     "MonkeyVillage-TUnlock",
     "EngineerMonkey-TUnlock",
-    "Skywarden-TUnlock"
+    "Skywarden-TUnlock",
+    "Bloonscrapper-TUnlock",
 })
 
 # Towers that can deal with DDTs.
@@ -87,6 +89,7 @@ DDT_COUNTER_TOWERS: frozenset = frozenset({
     "SuperMonkey-TUnlock",
     "SpikeFactory-TUnlock",
     "MonkeyVillage-TUnlock",
+    "Bloonscrapper-TUnlock",
 })
 
 # Income towers.
@@ -99,7 +102,7 @@ WATER_TOWERS: frozenset = frozenset({
     "Mermonkey-TUnlock",
 })
 
-# All 26 towers — used for n_towers counting.
+# All 27 towers — used for n_towers counting.
 ALL_TOWERS: frozenset = frozenset({
     "DartMonkey-TUnlock",
     "BoomerangMonkey-TUnlock",
@@ -126,7 +129,8 @@ ALL_TOWERS: frozenset = frozenset({
     "EngineerMonkey-TUnlock",
     "BeastHandler-TUnlock",
     "Desperado-TUnlock",
-    "Skywarden-TUnlock"
+    "Skywarden-TUnlock",
+    "Bloonscrapper-TUnlock",
 })
 
 LAND_TOWERS: frozenset = ALL_TOWERS - WATER_TOWERS
@@ -177,7 +181,7 @@ _NO_WATER_MAPS: frozenset = frozenset({
     "MonkeyMeadow", "TreeStump", "TownCentre", "OneTwoTree", "Scrapyard", "AlpineRun", "Hedge",
     # Intermediate
     "LostCrevasse", "CoveredGarden", "QuietStreet", "Encrypted", "Bazaar", "KartsNDarts",
-    "MoonLanding", "Cracked",
+    "MoonLanding", "Cracked", "ScrapyardDerby",
     # Advanced
     "MushroomGrotto", "PartyParade", "SunsetGulch", "LastResort", "CastleRevenge",
     "MidnightMansion", "SunkenColumns", "XFactor", "Mesa", "Geared", "Spillway", "Cornfield",

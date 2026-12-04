@@ -216,7 +216,7 @@ class BloonsItems:
         "Primary Monkeys": ["DartMonkey", "BoomerangMonkey", "BombShooter", "TackShooter", "IceMonkey", "GlueGunner", "Desperado"],
         "Military Monkeys": ["SniperMonkey", "MonkeySub", "MonkeyBuccaneer", "MonkeyAce", "HeliPilot", "MortarMonkey", "DartlingGunner"],
         "Magic Monkeys": ["WizardMonkey", "SuperMonkey", "NinjaMonkey", "Alchemist", "Druid", "Mermonkey", "Skywarden"],
-        "Support Monkeys": ["BananaFarm", "SpikeFactory", "MonkeyVillage", "EngineerMonkey", "BeastHandler"],
+        "Support Monkeys": ["BananaFarm", "SpikeFactory", "MonkeyVillage", "EngineerMonkey", "BeastHandler", "Bloonscrapper"],
     }
 
     # Reverse lookup used by the logic rules in category lock mode, where a monkey is
@@ -259,6 +259,7 @@ class BloonsItems:
         "BeastHandler",
         "Desperado",
         "Skywarden",
+        "Bloonscrapper"
     ]
 
     display_name_to_id: Dict[str, str] = {
@@ -288,6 +289,7 @@ class BloonsItems:
         "Beast Handler": "BeastHandler",
         "Desperado": "Desperado",
         "Skywarden": "Skywarden",
+        "Bloonscrapper": "Bloonscrapper"
     }
 
     id_to_display_name: Dict[str, str] = {v: k for k, v in display_name_to_id.items()}

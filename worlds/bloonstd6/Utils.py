@@ -137,6 +137,17 @@ class Shared:
         "SupaThrive",
         "PowerfulMonkeyStorm",
         "GrandPrixSpree",
+        "ExplosiveEntry",
+        "ComortaratedStrike",
+        "CoralSharpening",
+        "MakeASplash",
+        "TheOceansChosen",
+        "TheEarlyBird",
+        "LaserBeamSharks",
+        "Philosoraptors",
+        "DegreesOfInsight",
+        "SunsEnlighten",
+        "UnitedInOurDifferences"
     ]
     heroIDs: List[str] = [
         "Quincy",
@@ -186,5 +197,6 @@ class Shared:
         "EngineerMonkey",
         "BeastHandler",
         "Desperado",
-        "Skywarden"
+        "Skywarden",
+        "Bloonscrapper",
     ]
